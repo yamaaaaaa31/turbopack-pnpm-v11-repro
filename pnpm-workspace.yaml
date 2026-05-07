@@ -1,3 +1,4 @@
+enableGlobalVirtualStore: true
 ignoredBuiltDependencies:
   - sharp
   - unrs-resolver
